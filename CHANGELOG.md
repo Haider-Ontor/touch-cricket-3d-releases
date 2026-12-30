@@ -1,9 +1,10 @@
 # Every version, newest first
 
-The full app is **v3.2.0**; every version after it is a small update that the game fetches itself (UPDATE in the menu).
+The full app is **v10.3.1**; every version after it is a small update that the game fetches itself (UPDATE in the menu).
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.3.1** | 2026-12-30 | The whole game up to today in one download: everything from the small updates since v3.2.0. BPL with its auction, careers with skills and reputation, tournaments, match day with pitch report and forecast, reviews and tracking, stamina for batters and bowlers, truer bounce, strokes that fit the line of the ball. Installs over your game; settings and saves are kept. |
 | **v10.3.0** | 2026-12-30 | Career: your reputation follows your skill, and you go up a level only when you are good enough for it. Weak batters and weak bowlers are now an even match. Balls bounce true, with a surprise only on a broken pitch. Bowlers get tired: watch the bar under the bowler's name. Balls at the legs are no longer driven through the covers, and balls on off stump no longer go to fine leg. Throws from close hit the stumps more often than long ones, and go round the batter. |
 | **v10.2.0** | 2026-12-30 | Confirm and Cancel before anything is simulated or skipped. New MATCH DAY page before every match: pitch report, weather forecast and your eleven. Set your batting order by hand in every mode. FULL CARD shows the whole player card again. A match in progress no longer stays behind after you simulate it. |
 | **v10.1.0** | 2026-12-30 | Fielders and batters run off their speed instead of stopping dead. The bat goes from hand to hand on the run with natural arms, and rests properly on the shoulder. Bowlers keep their eyes on the batter. Bowlers set traps and spring a surprise ball. Steadier heads, better elbows and wrists, cleaner pick-ups on the run, the non-striker backs up with his bat low. |
