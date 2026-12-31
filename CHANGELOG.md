@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.5.1** | 2026-12-31 | Keeper and fielders break the stumps like real players. Ordinary throws are taken standing up, bails stay on. Batters step out of the way of throws. When the phone stutters the game slows for a blink and no longer jumps. Bowler's feet slip less. |
 | **v10.5.0** | 2026-12-31 | Fair run outs: the computer's batters misjudge runs like people do, throws go to the better end, stumps are broken sooner. Hands and arms stay out of the body. The ball no longer jumps into the hand. Fielders' feet hold the grass. While you bat you see the type of every ball with its sign. |
 | **v10.4.0** | 2026-12-30 | Choose your next batter when a wicket falls (Settings, Gameplay). Men turn without flipping round and heads swing less. The bat goes round the body, not through it. The keeper reaches a ball that has stopped before it is in his glove. |
 | **v10.3.1** | 2026-12-30 | The whole game up to today in one download: everything from the small updates since v3.2.0. BPL with its auction, careers with skills and reputation, tournaments, match day with pitch report and forecast, reviews and tracking, stamina for batters and bowlers, truer bounce, strokes that fit the line of the ball. Installs over your game; settings and saves are kept. |
