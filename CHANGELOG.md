@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.8.0** | 2026-12-31 | Fielders run and pick up like real fielders. A ball over a fielder's head: he turns and goes at once. New wicket celebrations. Reviews in TV order. Keeper up to the stumps for spin. Smaller helmets and caps. Bat close to the body between balls. ODI and Test innings start with proper strokes. |
 | **v10.7.0** | 2026-12-31 | Fast bowlers swing the ball more. Spin goes by the format: a new ball hardly turns, a T20 ball a little, a one-day ball more, a worn Test pitch the most. The bowling pad shows your effort in per cent. The batters just call Yes. Small errors mended. |
 | **v10.6.2** | 2026-12-31 | Fixed: the game closed when a saved match was resumed, in career and every other mode. Also: the leg glance off the front foot stays low, and arms stay out of the body. |
 | **v10.6.1** | 2026-12-31 | Between two balls the batter handles the bat properly: no hand waving in the air, no bat jumping from hand to hand, and he goes down into his stance in one smooth movement. The hitch as bat meets ball and as the bowler lets go is much shorter. Fixed: the batter could lose his pose for a moment in the middle of a stroke. |
