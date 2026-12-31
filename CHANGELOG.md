@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.6.1** | 2026-12-31 | Between two balls the batter handles the bat properly: no hand waving in the air, no bat jumping from hand to hand, and he goes down into his stance in one smooth movement. The hitch as bat meets ball and as the bowler lets go is much shorter. Fixed: the batter could lose his pose for a moment in the middle of a stroke. |
 | **v10.6.0** | 2026-12-31 | Smoother batting from the bowler's load-up to the run, less lag at the hit. Edges fly fast to the slips, gully and point, and top edges can go for four or six. The keeper moves evenly and stays off the pitch. Steady catching, juggled catches are rare. The scoreboard always shows this over. |
 | **v10.5.1** | 2026-12-31 | Keeper and fielders break the stumps like real players. Ordinary throws are taken standing up, bails stay on. Batters step out of the way of throws. When the phone stutters the game slows for a blink and no longer jumps. Bowler's feet slip less. |
 | **v10.5.0** | 2026-12-31 | Fair run outs: the computer's batters misjudge runs like people do, throws go to the better end, stumps are broken sooner. Hands and arms stay out of the body. The ball no longer jumps into the hand. Fielders' feet hold the grass. While you bat you see the type of every ball with its sign. |
