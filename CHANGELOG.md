@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.9.4** | 2027-01-01 | No jerks after a shot, no floating or stuttering steps, batter no longer leans back, smooth slow motion replays, hard hits ride up over the boundary triangles, the ball bumps on its seam |
 | **v10.9.3** | 2027-01-01 | Batting stance: hands at the belt, bat back over the stumps, face on the bowler, head over the front foot. Elbows no longer bend sideways. Red ball on the small bat in Tests, lighter dusty pitch, camera follows the ball at once, no flags at the grounds. |
 | **v10.9.2** | 2027-01-01 | Nobody slides any more: shoes stay where they are put down. The batter steps back into his crease at once after a shot and after a run. Restart match in the pause menu, and it asks before a match is thrown away. |
 | **v10.9.1** | 2027-01-01 | Batting strokes mended: no more arms bending backwards in sweeps, glances and drives. Better waiting stance. A new career needs a name, with a bigger name box. |
