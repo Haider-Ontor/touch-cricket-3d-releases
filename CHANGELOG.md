@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v10.9.6** | 2027-01-02 | New batting: 69 shots play with the whole body, a real stride, the front knee bent, the back toe dragged and a finish that is held. Off spinner's elbow fixed. Stance and bat tapping are not changed yet. |
 | **v10.9.5** | 2027-01-01 | Batters are ready in their own stance before the bowler runs in, six stances, back elbow right. Two real steps in the crease, no falling over between balls, no cloth through the pads, forearms inside human limits. |
 | **v10.9.4** | 2027-01-01 | No jerks after a shot, no floating or stuttering steps, batter no longer leans back, smooth slow motion replays, hard hits ride up over the boundary triangles, the ball bumps on its seam |
 | **v10.9.3** | 2027-01-01 | Batting stance: hands at the belt, bat back over the stumps, face on the bowler, head over the front foot. Elbows no longer bend sideways. Red ball on the small bat in Tests, lighter dusty pitch, camera follows the ball at once, no flags at the grounds. |
