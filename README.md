@@ -2,7 +2,7 @@
 
 A 3D broadcast-view cricket game for Android phones and Windows computers.
 
-**Newest version: v11.1.0** (2027-01-02). The download below is the full app v10.3.1; open the game once and tap **UPDATE** in its menu to get v11.1.0.
+**Newest version: v11.2.0** (2027-01-02). The download below is the full app v10.3.1; open the game once and tap **UPDATE** in its menu to get v11.2.0.
 
 ## [⬇ Download the latest APK](https://github.com/Haider-Ontor/touch-cricket-3d-releases/releases/latest/download/TouchCricket3D.apk)
 

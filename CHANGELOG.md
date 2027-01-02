@@ -4,6 +4,7 @@ The full app is **v10.3.1**; every version after it is a small update that the g
 
 | Version | Date | What is new |
 |---|---|---|
+| **v11.2.0** | 2027-01-02 | Career: your captain bowls you in spells in ODI, T20 and Tests, not all your overs in a row. Pull and hook: the batter stands on his legs at the hit instead of sitting, and no longer bobs after a shot. |
 | **v11.1.0** | 2027-01-02 | New batting stance with six types, only some of them tap the bat. Steady head. Shots off the back foot are played upright and the back foot steps under him, so he falls over much less. Not finished: he still sits too deep in the pull and the hook. |
 | **v11.0.0** | 2027-01-02 | Career mode: pick your player's height in feet and inches (5 ft 3 to 6 ft 7), when you make him or later under SHIRT, HEIGHT. Batting: a spinner's ball at stump height is pulled off the back foot; a fast bowler's ball of that length is too quick to pull well. |
 | **v10.9.6** | 2027-01-02 | New batting: 69 shots play with the whole body, a real stride, the front knee bent, the back toe dragged and a finish that is held. Off spinner's elbow fixed. Stance and bat tapping are not changed yet. |
